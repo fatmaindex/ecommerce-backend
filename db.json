@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Crew Neck T-Shirt (White)",
+    "price": 25.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 50
+  },
+  {
+    "id": 2,
+    "title": "Slim Fit Stretch Denim Jeans",
+    "price": 69.99,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 30
+  },
+  {
+    "id": 3,
+    "title": "Heavyweight Fleece Hoodie (Navy)",
+    "price": 49.50,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 45
+  },
+  {
+    "id": 4,
+    "title": "Windbreaker Running Jacket",
+    "price": 75.99,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 25
+  },
+  {
+    "id": 5,
+    "title": "Elegant V-Neck Dress (Black)",
+    "price": 99.00,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 20
+  },
+  {
+    "id": 6,
+    "title": "Performance Athletic Shorts",
+    "price": 35.00,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 60
+  },
+  {
+    "id": 7,
+    "title": "Washed Cotton Chino Pants",
+    "price": 55.50,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 33
+  },
+  {
+    "id": 8,
+    "title": "Zip-Up Training Top",
+    "price": 42.99,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 40
+  },
+  {
+    "id": 9,
+    "title": "Graphic Pullover Sweatshirt",
+    "price": 52.00,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 38
+  },
+  {
+    "id": 10,
+    "title": "Classic Denim Jacket (Blue)",
+    "price": 85.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 22
+  },
+  {
+    "id": 11,
+    "title": "Long-Sleeve Henley Shirt",
+    "price": 38.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Tops",
+    "quantity": 55
+  },
+  {
+    "id": 12,
+    "title": "Comfy Lounge Jogger Pants",
+    "price": 45.99,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 48
+  },
+  {
+    "id": 13,
+    "title": "A-Line Mini Skirt (Plaid)",
+    "price": 39.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 30
+  },
+  {
+    "id": 14,
+    "title": "Waterproof Hiking Jacket",
+    "price": 110.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 18
+  },
+  {
+    "id": 15,
+    "title": "Basic Cotton Tank Top (Grey)",
+    "price": 18.00,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Tops",
+    "quantity": 70
+  },
+  {
+    "id": 16,
+    "title": "Cargo Utility Pants",
+    "price": 60.50,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 28
+  },
+  {
+    "id": 17,
+    "title": "Striped Classic T-Shirt",
+    "price": 27.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 52
+  },
+  {
+    "id": 18,
+    "title": "Bootcut Dark Wash Jeans",
+    "price": 75.00,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 29
+  },
+  {
+    "id": 19,
+    "title": "Half-Zip Training Pullover",
+    "price": 55.99,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 41
+  },
+  {
+    "id": 20,
+    "title": "Insulated Puffer Jacket",
+    "price": 130.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 15
+  },
+  {
+    "id": 21,
+    "title": "Summer Floral Sundress",
+    "price": 79.99,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 23
+  },
+  {
+    "id": 22,
+    "title": "Basketball Mesh Shorts",
+    "price": 30.99,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 65
+  },
+  {
+    "id": 23,
+    "title": "Tapered Ankle Trousers",
+    "price": 62.00,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 31
+  },
+  {
+    "id": 24,
+    "title": "Yoga Flex Leggings",
+    "price": 49.00,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 44
+  },
+  {
+    "id": 25,
+    "title": "Vintage Washed Sweatshirt",
+    "price": 58.00,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 36
+  },
+  {
+    "id": 26,
+    "title": "Trench Coat (Beige)",
+    "price": 150.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 12
+  },
+  {
+    "id": 27,
+    "title": "Ribbed Knit Top",
+    "price": 30.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Tops",
+    "quantity": 58
+  },
+  {
+    "id": 28,
+    "title": "Cuffed Hem Joggers",
+    "price": 47.00,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 46
+  },
+  {
+    "id": 29,
+    "title": "Pleated Midi Skirt",
+    "price": 45.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 28
+  },
+  {
+    "id": 30,
+    "title": "Bomber Jacket (Green)",
+    "price": 95.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 21
+  },
+  {
+    "id": 31,
+    "title": "Sleeveless Active Tank",
+    "price": 22.00,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Sportswear",
+    "quantity": 68
+  },
+  {
+    "id": 32,
+    "title": "Wide-Leg Culotte Pants",
+    "price": 68.00,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 27
+  },
+  {
+    "id": 33,
+    "title": "Oversized Graphic Tee",
+    "price": 29.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 53
+  },
+  {
+    "id": 34,
+    "title": "High-Waisted Skinny Jeans",
+    "price": 72.99,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 32
+  },
+  {
+    "id": 35,
+    "title": "Plain Zip-Up Hoodie (Black)",
+    "price": 47.50,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 43
+  },
+  {
+    "id": 36,
+    "title": "Denim Trucker Jacket",
+    "price": 89.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 24
+  },
+  {
+    "id": 37,
+    "title": "Cotton Blend Midi Dress",
+    "price": 85.00,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 19
+  },
+  {
+    "id": 38,
+    "title": "Gym Training Shorts (Knee Length)",
+    "price": 33.00,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 62
+  },
+  {
+    "id": 39,
+    "title": "Linen Blend Trousers",
+    "price": 65.00,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 29
+  },
+  {
+    "id": 40,
+    "title": "Seamless Sports Bra",
+    "price": 28.00,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 48
+  },
+  {
+    "id": 41,
+    "title": "Color Block Crewneck",
+    "price": 54.99,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 39
+  },
+  {
+    "id": 42,
+    "title": "Parka Jacket with Hood",
+    "price": 140.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 14
+  },
+  {
+    "id": 43,
+    "title": "Mock Neck Long-Sleeve",
+    "price": 32.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Tops",
+    "quantity": 56
+  },
+  {
+    "id": 44,
+    "title": "Fleece Lined Sweatpants",
+    "price": 49.00,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 45
+  },
+  {
+    "id": 45,
+    "title": "Denim Mini Skirt",
+    "price": 42.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 26
+  },
+  {
+    "id": 46,
+    "title": "Reversible Vest Jacket",
+    "price": 75.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 23
+  },
+  {
+    "id": 47,
+    "title": "Quick-Dry T-Shirt",
+    "price": 28.99,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Sportswear",
+    "quantity": 64
+  },
+  {
+    "id": 48,
+    "title": "Classic Straight Leg Jeans",
+    "price": 70.00,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 35
+  },
+  {
+    "id": 49,
+    "title": "Overshirt (Flannel)",
+    "price": 49.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 47
+  },
+  {
+    "id": 50,
+    "title": "Relaxed Fit Cargo Pants",
+    "price": 64.99,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 37
+  },
+  {
+    "id": 51,
+    "title": "Brushed Cotton Sweatpants",
+    "price": 51.00,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 42
+  },
+  {
+    "id": 52,
+    "title": "Quilted Lightweight Jacket",
+    "price": 105.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 17
+  },
+  {
+    "id": 53,
+    "title": "Slip Dress (Satin)",
+    "price": 89.99,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 22
+  },
+  {
+    "id": 54,
+    "title": "Running Capris",
+    "price": 40.00,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 55
+  },
+  {
+    "id": 55,
+    "title": "Tailored Dress Trousers",
+    "price": 79.00,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 26
+  },
+  {
+    "id": 56,
+    "title": "High-Impact Sports Bra",
+    "price": 32.00,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 51
+  },
+  {
+    "id": 57,
+    "title": "Hooded Sweatshirt with Pockets",
+    "price": 59.99,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 34
+  },
+  {
+    "id": 58,
+    "title": "Faux Leather Moto Jacket",
+    "price": 115.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 16
+  },
+  {
+    "id": 59,
+    "title": "Jersey T-Shirt Dress",
+    "price": 45.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Dresses",
+    "quantity": 30
+  },
+  {
+    "id": 60,
+    "title": "Cropped Flare Pants",
+    "price": 58.00,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 34
+  },
+  {
+    "id": 61,
+    "title": "Ruffled Hem Skirt",
+    "price": 48.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 29
+  },
+  {
+    "id": 62,
+    "title": "Lightweight Raincoat",
+    "price": 99.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 20
+  },
+  {
+    "id": 63,
+    "title": "Compression Leggings",
+    "price": 55.00,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Sportswear",
+    "quantity": 53
+  },
+  {
+    "id": 64,
+    "title": "High-Rise Corduroy Pants",
+    "price": 67.00,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 30
+  },
+  {
+    "id": 65,
+    "title": "Ribbed Turtleneck Top",
+    "price": 35.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 49
+  },
+  {
+    "id": 66,
+    "title": "Destroyed Detail Jeans",
+    "price": 82.00,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 25
+  },
+  {
+    "id": 67,
+    "title": "Oversized Cotton Hoodie",
+    "price": 55.00,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 40
+  },
+  {
+    "id": 68,
+    "title": "Military Style Jacket",
+    "price": 125.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 14
+  },
+  {
+    "id": 69,
+    "title": "Tiered Ruffle Dress",
+    "price": 105.00,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 17
+  },
+  {
+    "id": 70,
+    "title": "Seamless Biker Shorts",
+    "price": 28.00,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 72
+  },
+  {
+    "id": 71,
+    "title": "Cigarette Trousers",
+    "price": 69.00,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 28
+  },
+  {
+    "id": 72,
+    "title": "Full-Zip Tracksuit Bottoms",
+    "price": 53.00,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 39
+  },
+  {
+    "id": 73,
+    "title": "Minimalist Crewneck Sweater",
+    "price": 49.99,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 37
+  },
+  {
+    "id": 74,
+    "title": "Classic Wool Coat",
+    "price": 180.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 10
+  },
+  {
+    "id": 75,
+    "title": "Mesh Panel Sports Top",
+    "price": 31.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Sportswear",
+    "quantity": 58
+  },
+  {
+    "id": 76,
+    "title": "Straight Leg Trousers (Formal)",
+    "price": 75.99,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 24
+  },
+  {
+    "id": 77,
+    "title": "Button-Front Mini Skirt",
+    "price": 37.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 31
+  },
+  {
+    "id": 78,
+    "title": "Down-Filled Parka",
+    "price": 160.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 11
+  },
+  {
+    "id": 79,
+    "title": "Activewear Baselayer Top",
+    "price": 34.00,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Sportswear",
+    "quantity": 60
+  },
+  {
+    "id": 80,
+    "title": "Paper Bag Waist Pants",
+    "price": 63.00,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 26
+  },
+  {
+    "id": 81,
+    "title": "Scoop Neck T-Shirt",
+    "price": 26.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 55
+  },
+  {
+    "id": 82,
+    "title": "Raw Hem Skinny Jeans",
+    "price": 71.00,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 29
+  },
+  {
+    "id": 83,
+    "title": "Printed Pullover Hoodie",
+    "price": 51.50,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 44
+  },
+  {
+    "id": 84,
+    "title": "Casual Blazer",
+    "price": 95.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 22
+  },
+  {
+    "id": 85,
+    "title": "Off-Shoulder Knit Dress",
+    "price": 78.00,
+    "image": "assets/img/products/f5.jpg",
+    "category": "Dresses",
+    "quantity": 20
+  },
+  {
+    "id": 86,
+    "title": "Woven Gym Shorts",
+    "price": 36.99,
+    "image": "assets/img/products/f6.jpg",
+    "category": "Sportswear",
+    "quantity": 63
+  },
+  {
+    "id": 87,
+    "title": "Cuffed Utility Trousers",
+    "price": 66.00,
+    "image": "assets/img/products/f7.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 27
+  },
+  {
+    "id": 88,
+    "title": "Seamless Gym Leggings",
+    "price": 49.99,
+    "image": "assets/img/products/f8.jpg",
+    "category": "Sportswear",
+    "quantity": 46
+  },
+  {
+    "id": 89,
+    "title": "Heavy Cotton Sweatshirt (Maroon)",
+    "price": 57.00,
+    "image": "assets/img/products/n1.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 38
+  },
+  {
+    "id": 90,
+    "title": "Corduroy Sherpa Jacket",
+    "price": 110.00,
+    "image": "assets/img/products/n2.jpg",
+    "category": "Jackets",
+    "quantity": 15
+  },
+  {
+    "id": 91,
+    "title": "Slim Fit Polo Shirt",
+    "price": 39.00,
+    "image": "assets/img/products/n3.jpg",
+    "category": "Tops",
+    "quantity": 57
+  },
+  {
+    "id": 92,
+    "title": "Brushed Flannel Trousers",
+    "price": 60.00,
+    "image": "assets/img/products/n4.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 30
+  },
+  {
+    "id": 93,
+    "title": "Pleated Tennis Skirt",
+    "price": 41.00,
+    "image": "assets/img/products/n5.jpg",
+    "category": "Skirts",
+    "quantity": 33
+  },
+  {
+    "id": 94,
+    "title": "3-in-1 Waterproof Coat",
+    "price": 170.00,
+    "image": "assets/img/products/n6.jpg",
+    "category": "Jackets",
+    "quantity": 13
+  },
+  {
+    "id": 95,
+    "title": "Seamless Running Shorts",
+    "price": 29.00,
+    "image": "assets/img/products/n7.jpg",
+    "category": "Sportswear",
+    "quantity": 65
+  },
+  {
+    "id": 96,
+    "title": "Skinny Cargo Pants",
+    "price": 65.00,
+    "image": "assets/img/products/n8.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 25
+  },
+  {
+    "id": 97,
+    "title": "High Neck Thermal Top",
+    "price": 32.00,
+    "image": "assets/img/products/f1.jpg",
+    "category": "Tops",
+    "quantity": 50
+  },
+  {
+    "id": 98,
+    "title": "Distressed Boyfriend Jeans",
+    "price": 78.00,
+    "image": "assets/img/products/f2.jpg",
+    "category": "Pants / Jeans",
+    "quantity": 28
+  },
+  {
+    "id": 99,
+    "title": "Fitted Full Zip Sweatshirt",
+    "price": 54.00,
+    "image": "assets/img/products/f3.jpg",
+    "category": "Hoodies / Sweatshirts",
+    "quantity": 41
+  },
+  {
+    "id": 100,
+    "title": "Lightweight Padded Gilet",
+    "price": 85.00,
+    "image": "assets/img/products/f4.jpg",
+    "category": "Jackets",
+    "quantity": 23
+  }
+]
