@@ -12,10 +12,8 @@ exports.getProductByID = async (req, res) => {
 // GET products with filters, pagination, and sorting
 exports.getProducts = async (req, res) => {
   try {
-    //delegate to service layer
     const { search, category, limit, sort, page } = req.query;
     const productsData = await productService.getProducts({ search, category, limit, sort, page });
-    //send response like { pageNumber, limit, totalPages, products }
     res.json(productsData);
   } catch (err) {
     res.status(500).json({ message: err.message });

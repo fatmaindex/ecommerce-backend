@@ -35,7 +35,6 @@ exports.getProducts = async ({ search, category, limit: reqLimit, sort: reqSort,
             default: sort = { createdAt: -1 };
         }
     }
-    console.log("Filter:", filter, "Sort:", sort);
     const totalProducts = await Product.countDocuments(filter);
     const totalPages = Math.ceil(totalProducts / limit);
     if (pageNumber > totalPages) pageNumber = totalPages;
