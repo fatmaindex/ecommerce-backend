@@ -9,5 +9,6 @@ router.post('/', cartController.addToCart);
 router.get('/', cartController.getCart);
 router.delete('/:productId', cartController.removeFromCart);
 router.delete('/', cartController.clearCart);
+router.post('/merge', authMiddleware, cartController.handleMerge);
 
 module.exports = router;
