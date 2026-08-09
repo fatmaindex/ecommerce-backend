@@ -2,14 +2,12 @@ const Cart = require('../models/cart');
 const Product = require('../models/product');
 
 class CartService {
-    // إضافة منتج للسلة
+    // add item to cart
     async addItem(userId, productId, quantity) {
         try {
             const pId = Number(productId);
             const product = await Product.findOne({ id: pId });
-            
             if (!product) throw new Error('Product not found');
-
             let cart = await Cart.findOne({ userId });
 
             if (cart) {
@@ -32,7 +30,7 @@ class CartService {
         }
     }
 
-    // جلب سلة المستخدم
+    // get the user's cart
     async getUserCart(userId) {
         const cart = await Cart.findOne({ userId });
         if (!cart) return { items: [], totalPrice: 0 };
@@ -55,16 +53,38 @@ class CartService {
         };
     }
 
-    // مسح منتج واحد
+// داخل mergeUserCart في السيرفس
+async mergeUserCart(userId, guestItems) {
+    let cart = await Cart.findOne({ userId });
+    if (!cart) cart = new Cart({ userId, items: [] });
+
+    guestItems.forEach(guestItem => {
+        const gProductId = guestItem.product ? guestItem.product.id : guestItem.productId;
+        const existingItem = cart.items.find(item => item.productId.toString() === gProductId.toString());
+
+        if (existingItem) {
+            existingItem.quantity += Number(guestItem.quantity);
+        } else {
+            cart.items.push({
+                productId: Number(gProductId),
+                quantity: Number(guestItem.quantity),
+                price: Number(guestItem.price)
+            });
+        }
+    });
+
+    return await cart.save();
+}
+
+    // delete one product from cart
     async removeItem(userId, productId) {
         const cart = await Cart.findOne({ userId });
         if (!cart) throw new Error('Cart not found');
-        
+
         cart.items = cart.items.filter(item => Number(item.productId) !== Number(productId));
         return await cart.save();
     }
-
-    // تفريغ السلة تماماً
+    // clear the cart
     async emptyCart(userId) {
         const cart = await Cart.findOne({ userId });
         if (cart) {
@@ -74,5 +94,4 @@ class CartService {
     }
 }
 
-// تصدير نسخة من الكلاس
 module.exports = new CartService();
