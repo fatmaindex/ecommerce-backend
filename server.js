@@ -1,4 +1,8 @@
 require('dotenv').config();
+
+const dns = require('dns');
+dns.setServers(['8.8.8.8', '8.8.4.4']);
+
 const express = require('express');
 const https = require('https');
 const fs = require("fs");
@@ -6,7 +10,6 @@ const cors = require('cors');
 const app = express();
 const connectDB = require('./src/config/db');
 const cookieParser = require('cookie-parser');
-
 const productRoutes = require('./src/routes/productRoutes');
 const authRoutes = require('./src/routes/authRoutes');
 const userRoutes = require('./src/routes/userRoutes');
@@ -19,10 +22,6 @@ connectDB();
 app.use(express.json());
 app.use(cookieParser()); 
 
-// cors= cross origin resouse sharing
-// السيرفر بيقول:
-// اسمح للـ frontend اللي جاي منhttps://localhost:4200  
-// إنه يستقبل response ويبعت cookies
 app.use(cors({
   origin: 'https://localhost:4200',
   credentials: true
@@ -45,3 +44,4 @@ https.createServer(httpsOptions, app).listen(PORT, () => {
   console.log("Mongo URI:", process.env.MONGO_URI);
 
 });
+
